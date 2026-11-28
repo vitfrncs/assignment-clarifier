@@ -1,4 +1,3 @@
-import json
 import os
 import requests
 
@@ -29,7 +28,7 @@ def build_prompt(assignment):
 """
 
 def build_payload(prompt, model):
-    """Organiza dados no formato exigido pelo Ollama"""
+    """Organiza os dados para a API de chat compatível com OpenAI."""
     return {
         "model": model,
         "messages": [
@@ -42,8 +41,29 @@ def load_api_url():
     url = os.getenv("LLM_URL", "").strip()
     return url
 
+def load_tls_verify():
+    """Lê se o certificado HTTPS deve ser verificado."""
+    value = os.getenv("LLM_VERIFY_TLS", "true").strip().lower()
+
+    if value not in ("true", "false"):
+        raise ValueError(
+            "A variável LLM_VERIFY_TLS deve ser 'true' ou 'false'."
+        )
+
+    return value == "true"
+
 def send_request(url, payload):
-    response = requests.post(url, json=payload, timeout=(10,120))
+    """Envia a solicitação à API do modelo."""
+    verify_tls = load_tls_verify()
+
+    response = requests.post(
+        url,
+        json=payload,
+        headers={"Authorization": "Bearer anything"},
+        timeout=(10, 300),
+        verify=verify_tls,
+    )
+
     return response
 
 def check_response(response):
@@ -51,20 +71,39 @@ def check_response(response):
     return response.status_code == 200
 
 def extract_answer(data):
+    """Extrai o texto de uma resposta compatível com OpenAI."""
     if not isinstance(data, dict):
-        raise ValueError("A resposta do serviço não possui a estrutura esperada.") 
+        raise ValueError(
+            "A resposta do serviço não possui a estrutura esperada."
+        )
 
-    message = data.get("message")
+    choices = data.get("choices")
+    if not isinstance(choices, list) or not choices:
+        raise ValueError(
+            "A resposta do serviço não contém uma lista de respostas válida."
+        )
+
+    choice = choices[0]
+    if not isinstance(choice, dict):
+        raise ValueError(
+            "A primeira resposta do serviço possui formato inválido."
+        )
+
+    message = choice.get("message")
     if not isinstance(message, dict):
-        raise ValueError("A resposta do serviço não contém uma mensagem válida.")
+        raise ValueError(
+            "A resposta do serviço não contém uma mensagem válida."
+        )
 
     content = message.get("content")
     if not isinstance(content, str):
-        raise ValueError("O conteúdo da resposta do serviço não é um texto válido.") 
+        raise ValueError(
+            "O conteúdo da resposta do serviço não é um texto válido."
+        )
 
     content = content.strip()
     if not content:
-         raise ValueError("O serviço retornou uma resposta vazia.")
+        raise ValueError("O serviço retornou uma resposta vazia.")
 
     return content
 
@@ -72,9 +111,13 @@ def process_response(response):
     if not check_response(response):
         raise ValueError(f"O serviço retornou o status HTTP {response.status_code}")
 
-    data = response.json()
-    answer = extract_answer(data)
-    return answer
+    try:
+        data = response.json()
+    except requests.exceptions.JSONDecodeError:
+        raise ValueError(
+            "O serviço retornou uma resposta que não é um JSON válido."
+        ) from None
+    return extract_answer(data)
 
 def main():
     text = read_assignment()

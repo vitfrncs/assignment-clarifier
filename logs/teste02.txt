@@ -1,0 +1,23 @@
+Evidência de chamada real ao LLM institucional pelo Devel.
+O hostname interno foi substituído por [HOST_INSTITUCIONAL].
+O restante do log foi preservado.
+
+2026-11-28T22:13:04.186643630Z Enviando enunciado de teste ao serviço:
+2026-11-28T22:13:04.195701210Z /usr/local/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host '[HOST_INSTITUCIONAL]'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+2026-11-28T22:13:04.195714490Z   warnings.warn(
+2026-11-28T22:14:06.533623158Z 
+2026-11-28T22:14:06.533646002Z 
+2026-11-28T22:14:06.533649227Z Análise do enunciado:
+2026-11-28T22:14:06.533652231Z Objetivo: Desenvolver um programa em Python.
+2026-11-28T22:14:06.533654715Z 
+2026-11-28T22:14:06.533656979Z Entregas obrigatórias: Código do programa; Arquivo README.
+2026-11-28T22:14:06.533660714Z 
+2026-11-28T22:14:06.533663158Z Regras e restrições: O trabalho deve ser realizado em duplas. A linguagem de implementação deve ser Python.
+2026-11-28T22:14:06.533667925Z 
+2026-11-28T22:14:06.533671020Z Itens opcionais: Incluição de interface gráfica no programa.
+2026-11-28T22:14:06.533674204Z 
+2026-11-28T22:14:06.533677039Z Permissões: Não informado no enunciado.
+2026-11-28T22:14:06.533679793Z 
+2026-11-28T22:14:06.533682036Z Prazo: Não informado no enunciado.
+2026-11-28T22:14:06.533684380Z 
+2026-11-28T22:14:06.533686863Z Pontos a esclarecer: A descrição "um programa" carece de especificação sobre o tipo de funcionalidade, problema ou requisito funcionnal esperado; não há informações sobre bibliotecas permitidas, ambiente de execução ou critério de avaliação além do básico de entrega de código e documentação.
