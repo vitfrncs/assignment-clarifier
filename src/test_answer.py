@@ -1,30 +1,52 @@
 from main import extract_answer
 
 
-def test_extract_answer():
+def test_extract_answer_valid_response():
     data = {
-        "message": {
-            "role": "assistant",
-            "content": "  Objetivo: elaborar um relatório.  "
-        }
+        "choices": [
+            {
+                "message": {
+                    "role": "assistant",
+                    "content": "  Objetivo: entregar um relatório.  ",
+                }
+            }
+        ]
     }
 
-    result = extract_answer(data)
+    answer = extract_answer(data)
 
-    assert result == "Objetivo: elaborar um relatório."
-
+    assert answer == "Objetivo: entregar um relatório."
     print("Passou: extração de texto válido e remoção de espaços")
 
 
 def test_extract_answer_invalid_responses():
     cases = [
         ("Resposta em lista", []),
-        ("Mensagem ausente", {}),
-        ("Mensagem com tipo incorreto", {"message": "texto"}),
-        ("Conteúdo ausente", {"message": {}}),
-        ("Conteúdo numérico", {"message": {"content": 123}}),
-        ("Conteúdo vazio", {"message": {"content": ""}}),
-        ("Conteúdo com espaços", {"message": {"content": "   "}}),
+        ("Choices ausente", {}),
+        ("Choices com tipo incorreto", {"choices": "texto"}),
+        ("Choices vazio", {"choices": []}),
+        ("Primeira resposta inválida", {"choices": [123]}),
+        ("Mensagem ausente", {"choices": [{}]}),
+        (
+            "Mensagem com tipo incorreto",
+            {"choices": [{"message": "texto"}]},
+        ),
+        (
+            "Conteúdo ausente",
+            {"choices": [{"message": {}}]},
+        ),
+        (
+            "Conteúdo numérico",
+            {"choices": [{"message": {"content": 123}}]},
+        ),
+        (
+            "Conteúdo vazio",
+            {"choices": [{"message": {"content": ""}}]},
+        ),
+        (
+            "Conteúdo com espaços",
+            {"choices": [{"message": {"content": "   "}}]},
+        ),
     ]
 
     for description, data in cases:
@@ -39,6 +61,7 @@ def test_extract_answer_invalid_responses():
 
 
 if __name__ == "__main__":
-    test_extract_answer()
+    test_extract_answer_valid_response()
     test_extract_answer_invalid_responses()
+
     print("\nTodos os testes de extração passaram.")
