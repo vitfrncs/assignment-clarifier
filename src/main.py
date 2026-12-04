@@ -11,9 +11,9 @@ def read_assignment():
     text = input("Cole o enunciado da atividade: ")
     return text.strip()
 
-
-def main():
-    text = read_assignment()
+def run_assignment(text):
+    """Executa o fluxo de análise do enunciado."""
+    text = text.strip()
 
     if not text:
         print("Você precisa informar o enunciado da atividade.")
@@ -31,15 +31,39 @@ def main():
     try:
         response = send_request(api_url, payload)
         answer = process_response(response)
-    except requests.exceptions.RequestException:
-        print ("Não foi possível concluir a comunicação com o serviço de IA")
+
+    except requests.exceptions.SSLError:
+        print("Falha na conexão segura HTTPS com o serviço de IA.")
         return
+
+    except requests.exceptions.Timeout:
+        print("O tempo de espera pela resposta foi excedido.")
+        return
+
+    except requests.exceptions.ConnectionError:
+        print("Não foi possível estabelecer conexão com o serviço de IA.")
+        return
+
+    except requests.exceptions.RequestException:
+        print("Não foi possível concluir a comunicação com o serviço de IA.")
+        return
+
     except ValueError as error:
         print(f"Não foi possível processar a resposta: {error}")
         return
 
-    print ("\n\nAnálise do enunciado:")
+    return answer
+    
+def show_answer(answer):
+    print("\nAnálise do enunciado:")
     print(answer)
+
+def main():
+    text = read_assignment()
+    answer = run_assignment(text)
+
+    if answer is not None:
+        show_answer(answer)
 
 
 if __name__ == "__main__":
