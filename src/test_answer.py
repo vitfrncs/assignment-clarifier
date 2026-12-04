@@ -1,4 +1,4 @@
-from main import extract_answer
+from llm import extract_answer
 
 
 def test_extract_answer_valid_response():

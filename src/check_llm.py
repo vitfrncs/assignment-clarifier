@@ -1,13 +1,8 @@
 import requests
 
-from main import (
-    MODEL_NAME,
-    load_api_url,
-    build_prompt,
-    build_payload,
-    send_request,
-    process_response,
-)
+from config import MODEL_NAME, load_api_url
+
+from llm import build_prompt, build_payload, send_request, process_response
 
 assignment = (
     "Em duplas, desenvolvam um programa em Python. "
