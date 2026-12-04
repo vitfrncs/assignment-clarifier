@@ -46,8 +46,37 @@ def send_request(url, payload, verify_tls):
     return response
 
 def check_response(response):
-    """Verifica status da resposta HTTP retornada pela API"""
-    return response.status_code == 200
+    """Verifica o status HTTP e identifica possíveis falhas."""
+
+    status = response.status_code
+
+    if status == 200:
+        return
+
+    if status == 400:
+        raise ValueError("O serviço recebeu uma solicitação inválida.")
+
+    if status == 401:
+        raise ValueError("Falha de autenticação no serviço de IA.")
+
+    if status == 403:
+        raise ValueError("Acesso ao serviço de IA não autorizado.")
+
+    if status == 404:
+        raise ValueError("O recurso solicitado não foi encontrado.")
+
+    if status == 429:
+        raise ValueError("Limite de requisições atingido.")
+
+    if status == 504:
+        raise ValueError("O servidor excedeu o tempo de espera.")
+
+    if 500 <= status < 600:
+        raise ValueError(
+            "O serviço de IA está indisponível ou apresentou uma falha interna."
+        )
+
+    raise ValueError(f"Resposta HTTP inesperada: {status}.")
 
 def extract_answer(data):
     """Extrai o texto de uma resposta compatível com OpenAI."""
@@ -87,13 +116,16 @@ def extract_answer(data):
     return content
 
 def process_response(response):
-    if not check_response(response):
-        raise ValueError(f"O serviço retornou o status HTTP {response.status_code}")
+    """Valida e processa a resposta retornada pelo serviço."""
+
+    check_response(response)
 
     try:
         data = response.json()
+
     except requests.exceptions.JSONDecodeError:
         raise ValueError(
             "O serviço retornou uma resposta que não é um JSON válido."
         ) from None
+
     return extract_answer(data)

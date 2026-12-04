@@ -55,8 +55,8 @@ def run_assignment(text):
         return
 
     except ValueError as error:
-        print(f"Não foi possível processar a resposta: {error}")
-        return
+        print(f"Erro durante a execução: {error}")
+        return None
 
     return answer
     
