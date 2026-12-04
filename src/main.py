@@ -1,6 +1,6 @@
 import requests
 
-from config import MODEL_NAME, load_api_url
+from config import MODEL_NAME, load_api_url, load_tls_verify
 
 
 
@@ -19,7 +19,13 @@ def run_assignment(text):
         print("Você precisa informar o enunciado da atividade.")
         return
 
-    api_url = load_api_url()
+    try:
+        api_url = load_api_url()
+        verify_tls = load_tls_verify()
+
+    except ValueError as error:
+        print(f"Erro de configuração: {error}")
+        return None
 
     if not api_url:
         print("Configure a variável de ambiente LLM_URL antes de continuar.")
@@ -29,7 +35,7 @@ def run_assignment(text):
     payload = build_payload(prompt, MODEL_NAME)
 
     try:
-        response = send_request(api_url, payload)
+        response = send_request(api_url, payload, verify_tls)
         answer = process_response(response)
 
     except requests.exceptions.SSLError:

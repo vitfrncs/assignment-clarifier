@@ -32,9 +32,8 @@ def build_payload(prompt, model):
         "stream": False
     }
 
-def send_request(url, payload):
+def send_request(url, payload, verify_tls):
     """Envia a solicitação à API do modelo."""
-    verify_tls = load_tls_verify()
 
     response = requests.post(
         url,
