@@ -22,7 +22,7 @@ def build_prompt(assignment):
     Enunciado: {assignment}
 """
 
-def build_payload(prompt, model):
+def build_payload(prompt, model, temperature, max_tokens):
     """Organiza os dados para a API de chat compatível com OpenAI."""
     return {
         "model": model,
