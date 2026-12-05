@@ -1,0 +1,22 @@
+2026-12-05T23:12:03.391368310Z Executando caso de teste 04.
+2026-12-05T23:12:03.391437449Z WARNING | Verificação do certificado HTTPS desativada.
+2026-12-05T23:12:03.391453768Z INFO | Enviando requisição ao LLM.
+2026-12-05T23:12:03.400107734Z /usr/local/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host '[HOST_INSTITUCIONAL]'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+2026-12-05T23:12:03.400117578Z   warnings.warn(
+2026-12-05T23:13:19.035681348Z INFO | Status HTTP: 200
+2026-12-05T23:13:19.035714077Z INFO | Tempo da integração: 75.64 segundos.
+2026-12-05T23:13:19.036606451Z 
+2026-12-05T23:13:19.036624318Z Análise do enunciado:
+2026-12-05T23:13:19.036721653Z **Objetivo:** Desenvolver um banco de dados para uma pequena organização.
+2026-12-05T23:13:19.036727933Z 
+2026-12-05T23:13:19.036730977Z **Entregas obrigatórias:** Modelo conceitual, modelo lógico e scripts SQL.
+2026-12-05T23:13:19.036733982Z 
+2026-12-05T23:13:19.036737016Z **Regras e restrições:** Utilização do PostgreSQL é recomendada; caso seja utilizado outro SGBD relacional, inclua instruções específicas de instalação e execução. Caso seja implementada a interface gráfica, deverá ser acompanhada de um manual de utilização.
+2026-12-05T23:13:19.036741283Z 
+2026-12-05T23:13:19.036744047Z **Itens opcionais:** Implementação de uma interface gráfica.
+2026-12-05T23:13:19.036746921Z 
+2026-12-05T23:13:19.036749575Z **Permissões:** Utilização de outros SGBDs relacionais além do PostgreSQL.
+2026-12-05T23:13:19.036752459Z 
+2026-12-05T23:13:19.036755233Z **Prazo:** Não informado no enunciado.
+2026-12-05T23:13:19.036758018Z 
+2026-12-05T23:13:19.036760712Z **Pontos a esclarecer:** Não informado no enunciado.
