@@ -29,7 +29,9 @@ def build_payload(prompt, model):
         "messages": [
             {"role": "user", "content": prompt}
         ],
-        "stream": False
+        "stream": False,
+        "temperature": temperature,
+        "max_tokens": max_tokens
     }
 
 def send_request(url, payload, verify_tls):

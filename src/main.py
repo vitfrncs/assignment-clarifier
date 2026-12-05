@@ -1,6 +1,6 @@
 import requests
 
-from config import MODEL_NAME, load_api_url, load_tls_verify
+from config import MODEL_NAME, load_api_url, load_tls_verify, load_temperature, load_max_tokens
 
 
 
@@ -22,6 +22,8 @@ def run_assignment(text):
     try:
         api_url = load_api_url()
         verify_tls = load_tls_verify()
+        temperature = load_temperature()
+        max_tokens = load_max_tokens()
 
     except ValueError as error:
         print(f"Erro de configuração: {error}")
@@ -32,7 +34,7 @@ def run_assignment(text):
         return
     
     prompt = build_prompt(text)
-    payload = build_payload(prompt, MODEL_NAME)
+    payload = build_payload(prompt, MODEL_NAME, temperature, max_tokens)
 
     try:
         response = send_request(api_url, payload, verify_tls)

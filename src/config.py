@@ -4,6 +4,32 @@ from urllib.parse import urlparse
 
 MODEL_NAME = "qwen3.5:9b-q4_K_M"
 
+def load_temperature():
+    """Carrega e valida a temperatura do modelo."""
+
+    try:
+        temperature = float(os.getenv("LLM_TEMPERATURE", "0.2"))
+    except ValueError:
+        raise ValueError("LLM_TEMPERATURE deve ser um número.")
+
+    if not 0 <= temperature <= 1:
+        raise ValueError("LLM_TEMPERATURE deve estar entre 0 e 1.")
+
+    return temperature
+
+
+def load_max_tokens():
+    """Carrega e valida o limite de tokens da geração."""
+
+    try:
+        max_tokens = int(os.getenv("LLM_MAX_TOKENS", "4096"))
+    except ValueError:
+        raise ValueError("LLM_MAX_TOKENS deve ser um número inteiro.")
+
+    if max_tokens <= 0:
+        raise ValueError("LLM_MAX_TOKENS deve ser maior que zero.")
+
+    return max_tokens
 
 def load_api_url():
     """Carrega e valida o endereço da API."""
