@@ -1,0 +1,33 @@
+2026-12-05T23:58:37.660005226Z Executando caso de teste 02.
+2026-12-05T23:58:37.660055611Z WARNING | Verificação do certificado HTTPS desativada.
+2026-12-05T23:58:37.660075050Z INFO | Enviando requisição ao LLM.
+2026-12-05T23:58:37.668712557Z /usr/local/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host '[HOST_INSTITUCIONAL]'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+2026-12-05T23:58:37.668723333Z   warnings.warn(
+2026-12-06T00:00:21.049916990Z INFO | Status HTTP: 200
+2026-12-06T00:00:21.050009769Z INFO | Tempo da integração: 103.39 segundos.
+2026-12-06T00:00:21.050815643Z 
+2026-12-06T00:00:21.050821212Z Análise do enunciado:
+2026-12-06T00:00:21.050958608Z 1. Objetivo:
+2026-12-06T00:00:21.050961572Z Elaborar um relatório parcial de iniciação científica contendo as seções especificadas no enunciado.
+2026-12-06T00:00:21.050964958Z 
+2026-12-06T00:00:21.050967702Z 2. Entregas obrigatórias:
+2026-12-06T00:00:21.050970065Z Relatório parcial em formato PDF contendo introdução, objetivos, metodologia, resultados preliminares e referências bibliográficas.
+2026-12-06T00:00:21.050972549Z 
+2026-12-06T00:00:21.050974802Z 3. Regras e restrições:
+2026-12-06T00:00:21.050977296Z - Tamanho do documento: entre cinco e oito páginas (excluindo as referências).
+2026-12-06T00:00:21.050979710Z - Formato de arquivo: PDF.
+2026-12-06T00:00:21.050982143Z - Conteúdo dos resultados: Devem ser acompanhados de tabelas ou gráficos quando pertinente.
+2026-12-06T00:00:21.050984497Z - Natureza dos resultados: Não é necessário apresentar resultados conclusivos.
+2026-12-06T00:00:21.050986890Z 
+2026-12-06T00:00:21.050989174Z 4. Itens opcionais:
+2026-12-06T00:00:21.050991447Z Não informado no enunciado.
+2026-12-06T00:00:21.050993761Z 
+2026-12-06T00:00:21.050996034Z 5. Permissões:
+2026-12-06T00:00:21.050998317Z Não informado no enunciado.
+2026-12-06T00:00:21.051000581Z 
+2026-12-06T00:00:21.051002804Z 6. Prazo:
+2026-12-06T00:00:21.051005108Z Entrega do relatório até 20 de dezembro.
+2026-12-06T00:00:21.051007421Z 
+2026-12-06T00:00:21.051009674Z 7. Pontos a esclarecer:
+2026-12-06T00:00:21.051012008Z - Em que ano se refere o prazo de entrega (20 de dezembro)?
+2026-12-06T00:00:21.051014422Z - Quem deve avaliar o que é considerado "pertinente" para a inclusão de tabelas ou gráficos?

@@ -1,0 +1,29 @@
+2026-12-05T23:31:00.469633300Z Executando caso de teste 08.
+2026-12-05T23:31:00.469671871Z WARNING | Verificação do certificado HTTPS desativada.
+2026-12-05T23:31:00.469708183Z INFO | Enviando requisição ao LLM.
+2026-12-05T23:31:00.478185626Z /usr/local/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host '[HOST_INSTITUCIONAL]'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+2026-12-05T23:31:00.478196352Z   warnings.warn(
+2026-12-05T23:31:45.474751236Z INFO | Status HTTP: 200
+2026-12-05T23:31:45.474807267Z INFO | Tempo da integração: 45.01 segundos.
+2026-12-05T23:31:45.475615127Z 
+2026-12-05T23:31:45.475623178Z Análise do enunciado:
+2026-12-05T23:31:45.475735601Z Objetivo
+2026-12-05T23:31:45.475740388Z Desenvolver uma solução computacional para um problema relevante da sociedade.
+2026-12-05T23:31:45.475743783Z 
+2026-12-05T23:31:45.475746968Z Entregas obrigatórias
+2026-12-05T23:31:45.475749832Z Solução computacional; documentação necessária.
+2026-12-05T23:31:45.475752856Z 
+2026-12-05T23:31:45.475755570Z Regras e restrições
+2026-12-05T23:31:45.475758625Z Utilizar ferramentas adequadas; apresentar qualidade técnica; demonstrar os conhecimentos adquiridos na disciplina.
+2026-12-05T23:31:45.475761609Z 
+2026-12-05T23:31:45.475764323Z Itens opcionais
+2026-12-05T23:31:45.475767207Z Não informado no enunciado.
+2026-12-05T23:31:45.475770111Z 
+2026-12-05T23:31:45.475772905Z Permissões
+2026-12-05T23:31:45.475775759Z Não informado no enunciado.
+2026-12-05T23:31:45.475778734Z 
+2026-12-05T23:31:45.475781418Z Prazo
+2026-12-05T23:31:45.475784202Z Não informado no enunciado.
+2026-12-05T23:31:45.475787206Z 
+2026-12-05T23:31:45.475789910Z Pontos a esclarecer
+2026-12-05T23:31:45.475792784Z O que define como "ferramentas adequadas" para o contexto; quais itens compõem a "documentação necessária"; qual critério determina um problema como "relevante da sociedade".

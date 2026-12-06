@@ -1,0 +1,33 @@
+2026-12-06T00:04:11.671005323Z Executando caso de teste 07.
+2026-12-06T00:04:11.671050580Z WARNING | Verificação do certificado HTTPS desativada.
+2026-12-06T00:04:11.671061767Z INFO | Enviando requisição ao LLM.
+2026-12-06T00:04:11.680957365Z /usr/local/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host '[HOST_INSTITUCIONAL]'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+2026-12-06T00:04:11.680974641Z   warnings.warn(
+2026-12-06T00:05:43.848744221Z INFO | Status HTTP: 200
+2026-12-06T00:05:43.848816507Z INFO | Tempo da integração: 92.18 segundos.
+2026-12-06T00:05:43.849585678Z 
+2026-12-06T00:05:43.849594361Z Análise do enunciado:
+2026-12-06T00:05:43.849708247Z 1. Objetivo:
+2026-12-06T00:05:43.849718292Z Propor uma atividade educativa voltada para estudantes do ensino médio, no âmbito de um projeto de extensão.
+2026-12-06T00:05:43.849721647Z 
+2026-12-06T00:05:43.849724161Z 2. Entregas obrigatórias:
+2026-12-06T00:05:43.849726594Z - Proposta contendo descrição do público-alvo e dos recursos necessários.
+2026-12-06T00:05:43.849729208Z - Cronograma das atividades previstas (na apresentação final).
+2026-12-06T00:05:43.849731692Z 
+2026-12-06T00:05:43.849733915Z 3. Regras e restrições:
+2026-12-06T00:05:43.849736299Z - Cada grupo poderá ter no máximo quatro integrantes.
+2026-12-06T00:05:43.849738612Z - A avaliação considerará a relevância social da proposta e a viabilidade de execução.
+2026-12-06T00:05:43.849740986Z 
+2026-12-06T00:05:43.849743219Z 4. Itens opcionais:
+2026-12-06T00:05:43.849745502Z - Elaboração de um protótipo (não é obrigatória).
+2026-12-06T00:05:43.849748036Z 
+2026-12-06T00:05:43.849750259Z 5. Permissões:
+2026-12-06T00:05:43.849752543Z - Utilização de materiais digitais ou impressos.
+2026-12-06T00:05:43.849754836Z 
+2026-12-06T00:05:43.849757039Z 6. Prazo:
+2026-12-06T00:05:43.849759272Z Não informado no enunciado.
+2026-12-06T00:05:43.849761566Z 
+2026-12-06T00:05:43.849763759Z 7. Pontos a esclarecer:
+2026-12-06T00:05:43.849766273Z - Qual a data limite para a entrega da proposta e do cronograma?
+2026-12-06T00:05:43.849770389Z - A proposta deve ser entregue em formato físico, digital ou apenas na apresentação oral?
+2026-12-06T00:05:43.849773714Z - O cronograma deve ser entregue em um documento separado ou integrado à apresentação final?

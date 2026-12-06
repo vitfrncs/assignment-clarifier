@@ -1,0 +1,22 @@
+2026-12-05T23:25:20.374226170Z Executando caso de teste 06.
+2026-12-05T23:25:20.374277146Z WARNING | Verificação do certificado HTTPS desativada.
+2026-12-05T23:25:20.374311166Z INFO | Enviando requisição ao LLM.
+2026-12-05T23:25:20.383004900Z /usr/local/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host '[HOST_INSTITUCIONAL]'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+2026-12-05T23:25:20.383016668Z   warnings.warn(
+2026-12-05T23:26:29.212337490Z INFO | Status HTTP: 200
+2026-12-05T23:26:29.212425276Z INFO | Tempo da integração: 68.84 segundos.
+2026-12-05T23:26:29.213263741Z 
+2026-12-05T23:26:29.213268738Z Análise do enunciado:
+2026-12-05T23:26:29.213406324Z Objetivo: Produzir uma resenha crítica sobre um dos textos discutidos em sala.
+2026-12-05T23:26:29.213410310Z 
+2026-12-05T23:26:29.213412784Z Entregas obrigatórias: Documento final em PDF contendo síntese das ideias do autor e análise crítica fundamentada.
+2026-12-05T23:26:29.213415508Z 
+2026-12-05T23:26:29.213417851Z Regras e restrições: Formato de arquivo PDF. Fonte tamanho 12. Trabalho individual (não serão aceitos trabalhos em grupo).
+2026-12-05T23:26:29.213420355Z 
+2026-12-05T23:26:29.213422679Z Itens opcionais: Consultar outros autores para enriquecer a discussão. Extensão sugerida de três páginas.
+2026-12-05T23:26:29.213425253Z 
+2026-12-05T23:26:29.213427566Z Permissões: Selecionar um dos textos discutidos em sala. Não consultar outros autores (desde que não seja obrigatório).
+2026-12-05T23:26:29.213430060Z 
+2026-12-05T23:26:29.213432423Z Prazo: Não informado no enunciado.
+2026-12-05T23:26:29.213434847Z 
+2026-12-05T23:26:29.213438542Z Pontos a esclarecer: Quais são os textos específicos disponíveis para escolha? Qual o critério exato para considerar a análise como "fundamentada"?

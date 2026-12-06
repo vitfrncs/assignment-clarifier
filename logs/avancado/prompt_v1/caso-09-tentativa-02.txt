@@ -1,0 +1,8 @@
+2026-12-05T23:35:47.076424156Z Executando caso de teste 09.
+2026-12-05T23:35:47.076477466Z WARNING | Verificação do certificado HTTPS desativada.
+2026-12-05T23:35:47.076503304Z INFO | Enviando requisição ao LLM.
+2026-12-05T23:35:47.085050121Z /usr/local/lib/python3.12/site-packages/urllib3/connectionpool.py:1129: InsecureRequestWarning: Unverified HTTPS request is being made to host '[HOST_INSTITUCIONAL]'. Adding certificate verification is strongly advised. See: https://urllib3.readthedocs.io/en/latest/advanced-usage.html#tls-warnings
+2026-12-05T23:35:47.085061578Z   warnings.warn(
+2026-12-05T23:37:47.090129743Z INFO | Status HTTP: 504
+2026-12-05T23:37:47.090160769Z ERROR | Erro durante a execução: O servidor excedeu o tempo de espera.
+2026-12-05T23:37:47.090165215Z INFO | Tempo da integração: 120.01 segundos.
