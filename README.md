@@ -367,4 +367,4 @@ casos predefinidos em vez de uma entrada interativa.
 
 ## Vídeo de demonstração
 
-Vídeo de demonstração: a publicar.
+Vídeo de demonstração: [P0 - Assignment Clarifier](https://www.youtube.com/watch?v=4qXuSSxywhQ).
